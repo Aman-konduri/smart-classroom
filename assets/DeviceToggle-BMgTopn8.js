@@ -1,0 +1,1 @@
+import{j as e}from"./index-f867z-rh.js";function o({label:s,checked:t,onChange:a}){return e.jsx("button",{type:"button",className:"switch","aria-label":s,role:"switch","aria-checked":t,onClick:()=>a(!t),children:e.jsx("span",{})})}export{o as D};
